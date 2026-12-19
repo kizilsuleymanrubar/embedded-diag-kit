@@ -2,12 +2,10 @@
 
 Small C modules for Cortex-M microcontrollers. The Log module prints messages through a queue and also provides asserts and a reset-cause report. The Faults module explains what went wrong after a HardFault. The WDG module wraps the independent watchdog (IWDG).
 
-The reference port is for the STM32F411 and uses only CMSIS, not the HAL. You need GCC or Clang with C11 support.
-
 | Module | Files | Needs |
 |---|---|---|
-| [Log](#log) | `log.*`, `log_assert.*`, `log_raw.*`, `log_reset.*`, `log_config.h`, `log_port.h`, `log_port_stm32f4xx.c` | - |
-| [Faults](#faults) | `faults.c`, `faults.h` | Log, CMSIS |
+| [Log](#log) | `log.c`, `log.h`, `log_assert.c`, `log_assert.h`, `log_raw.c`, `log_raw.h`, `log_reset.c`, `log_reset.h`, `log_config.h`, `log_port.h`, `log_port_stm32f4xx.c` | CMSIS |
+| [Faults](#faults) | `faults.c`, `faults.h` | Log&CMSIS |
 | [WDG](#wdg) | `wdg.c`, `wdg.h` | CMSIS |
 
 ## Log
